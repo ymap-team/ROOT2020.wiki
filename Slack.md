@@ -37,3 +37,11 @@ Slackを開くと、講師の一人でSlackの管理者の水越さんから、�
 スクリーンショットは撮った直後、パソコンのクリップボードに保存されているので、Slackの投稿する場所で「command」+「V」(Mac)または「Ctrl」+「V」(Windows)で画像投稿の画面に移ります。やってみましょう。
 
 <img src="https://user-images.githubusercontent.com/18530814/79628580-11568780-817d-11ea-8cd2-7ac46bf526c5.png" width="300">
+
+### 投稿を修正・削除する
+
+自分の投稿は、修正や削除が可能です。タイプミスをしたときや、投稿後状況が変わったときは、適宜修正や削除をしてください。
+
+<img src="https://user-images.githubusercontent.com/18530814/79628852-f46f8380-817f-11ea-8940-50af264ea124.png" width="300">
+
+
