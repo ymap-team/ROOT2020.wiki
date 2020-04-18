@@ -14,7 +14,7 @@ https://join.slack.com/t/ymaproot/shared_invite/zt-d8n4g1xc-siXHBGVETbznkZWitvhs
 <img src="https://user-images.githubusercontent.com/18530814/79627970-aeaebd00-8177-11ea-966c-e11c8ab28b0f.png" width="300">
 
 ### 氏名(ローマ字)とパスワードを入力
-可読性向上のために、氏名はローマ字で、「姓」+「名」の順にしてください。パスワードは普段使っているものとは違うものにしましょう。**アカウントを作成する**でSlackへの登録完了です。
+可読性向上のために、氏名はローマ字で、 **「姓」+「名」** の順にしてください。パスワードは普段使っているものとは違うものにしましょう。**アカウントを作成する**でSlackへの登録完了です。
 
 <img src="https://user-images.githubusercontent.com/18530814/79628065-a1de9900-8178-11ea-8b5a-ab1f6eeb45b1.png" width="300">
 
