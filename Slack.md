@@ -1,6 +1,3 @@
-# Slack
-## 参加方法
-
 ### Slack参加用リンク
 
 このリンク https://join.slack.com/t/ymaproot/shared_invite/zt-d8n4g1xc-siXHBGVETbznkZWitvhswA へアクセスします。ROOT講習会の登録フォームで入力したメールアドレスを入力します。しばらくするとメールが届きます。
