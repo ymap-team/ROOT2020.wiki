@@ -1,43 +1,41 @@
 # Slack
 ## 参加方法
 
-### Slack参加用リンクへアクセス
-https://join.slack.com/t/ymaproot/shared_invite/zt-d8n4g1xc-siXHBGVETbznkZWitvhswA
+### Slack参加用リンク
 
-登録時に入力したメールアドレスを入力する。
+このリンク https://join.slack.com/t/ymaproot/shared_invite/zt-d8n4g1xc-siXHBGVETbznkZWitvhswA へアクセスします。ROOT講習会の登録フォームで入力したメールアドレスを入力します。しばらくするとメールが届きます。
 
 <img src="https://user-images.githubusercontent.com/18530814/79627916-54adf780-8177-11ea-8f5f-6157d81b9415.png" width="300">
 
-### メールアドレスの認証
-登録時のメールアドレスを入力する
+### メールアドレス認証
+下記のようなメールが届いたら、**ここをクリックして認証**を行います。
 
 <img src="https://user-images.githubusercontent.com/18530814/79627970-aeaebd00-8177-11ea-966c-e11c8ab28b0f.png" width="300">
 
 ### 氏名(ローマ字)とパスワード入力
-パスワードは普段使っているものとは違うものにすること
+可読性向上のために、氏名はローマ字で、「姓」+「名」の順にしてください。パスワードは普段使っているものとは違うものにしましょう。**アカウントを作成する**でSlackへの登録完了です。
 
 <img src="https://user-images.githubusercontent.com/18530814/79628065-a1de9900-8178-11ea-8b5a-ab1f6eeb45b1.png" width="300">
 
 ### 自己紹介
 
-講師の水越さんから、メッセージが届いていますので、まずは自己紹介をしてみましょう。
+Slackを開くと、講師の一人でSlackの管理者の水越さんから、メッセージが届いていますので、まずは自己紹介用チャンネルで自己紹介をしてみましょう。**#self-introduction** のように、**#**で始まるところはチャンネル名で、クリックするとそのチャンネルに移動することが出来ます。
+
+移動したら、下の方に投稿画面があるので、自己紹介を書き、右側の飛行機ボタンで投稿できます。
 
 <img src="https://user-images.githubusercontent.com/18530814/79628159-8b850d00-8179-11ea-9f65-46c19cee6d4d.png" width="600" border="3" />
-
-<br>
-<br>
 
 <img src="https://user-images.githubusercontent.com/18530814/79628209-e74f9600-8179-11ea-832e-2ea4fc66609a.png" width="600" />
 
 ### チュートリアル
 
-チャンネルに参加するには、「投稿テスト」に入ってみましょう。
+「Slackを始める」をクリックすると、チュートリアルが出てきます。チャンネルに参加するには、「#投稿テスト」に入ってみましょう。
 
 <img src="https://user-images.githubusercontent.com/18530814/79628628-87f38500-817d-11ea-9524-b84e0f266e49.png" width="300">
 
 ### 画像を投稿する
 
-講習会の前後に問題が発生した時、言葉で状況を説明するのは難しいことが多いので、コンソール画面のスクリーンショットを投稿するのがベストです。Mac環境だと「command」＋「shift」＋「4」で、必要な場所をドラッグすれば、スクリーンショットが得られます。Windows 10環境だと、「Winキー」+「Shift」+「S」です。
+問題が発生した時、言葉で状況を説明するのは難しいことが多いので、コンソール画面のスクリーンショットを投稿するのがベストです。Mac環境だと「command」＋「shift」＋「4」で、必要な場所をドラッグすれば、スクリーンショットが得られます。Windows 10環境だと、「Winキー」+「Shift」+「S」です。
 
 スクリーンショットは撮った直後、パソコンのクリップボードに保存されているので、Slackの投稿する場所で「command」+「V」(Mac)または「Ctrl」+「V」(Windows)で画像投稿の画面に移ります。やってみましょう。
 
