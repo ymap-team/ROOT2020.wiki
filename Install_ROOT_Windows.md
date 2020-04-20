@@ -194,6 +194,8 @@ $ root
 
 ## ROOTの削除方法
 
+何らかのトラブルが起きて、削除したい場合の手順です。
+
 ```
 $ sudo rm -rf /opt/root/6.20.04
 $ cd ~
@@ -204,7 +206,7 @@ $ rm -rf root_build/
 
 ## Ubuntuの削除方法
 
-「Win+R」で「cmd」を起動し、以下のコマンドを実行する。
+何らかのトラブルが起きて、削除したい場合、「Win+R」で「cmd」を起動し、以下のコマンドを実行する。
 
 ```
 wsl --unregister Ubuntu-18.04
