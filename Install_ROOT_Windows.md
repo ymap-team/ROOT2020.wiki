@@ -133,14 +133,15 @@ $ sudo apt -y install libgsl-dev
 cmakeする
 
 ```
-sudo cmake ../root-6.20.04 -DCMAKE_INSTALL_PREFIX=/opt/root/6.20.04 -P cmake_install.cmake
-sudo mkdir -p /opt/root/6.20.04
+$ sudo cmake ../root-6.20.04 -DCMAKE_INSTALL_PREFIX=/opt/root/6.20.04
+$ sudo mkdir -p /opt/root/6.20.04
 ```
 
 makeする。 `-j 8` は並列化するためのもので、スレッド数に応じて数字を変えるか、分からない場合は sudo makeだけでよい。
 makeはかなり時間がかかる。(当方の環境で8スレッド並列でやって1時間ほどかかった)
 ```
-sudo make -j 8
+$ sudo make -j 8
+$ sudo make install
 ```
 
 `~/.bashrc` にROOTのパスを通すため、以下のように追記する。
@@ -154,7 +155,7 @@ cd - > /dev/null
 
 `~/.bashrc` を再読み込み
 ```
-source ~/.bashrc
+$ source ~/.bashrc
 ```
 
 ## ROOTの起動の確認
@@ -162,7 +163,7 @@ source ~/.bashrc
 ROOTをグラフィックなしで起動できるか確認する。 `-b` はグラフィックなしのオプション。
 
 ```
-root -b
+$ root
 ```
 
 以下のように表示されればOK
@@ -176,15 +177,10 @@ root -b
    ------------------------------------------------------------------
 ```
 
-`.q` でROOTのモードから抜けられる。次に、ROOTをグラフィックありで起動してみる。
+`.demo` を実行し、GUIが出てくることを確認する。ボタンを色々押してみよう。
 
-```
-root
-```
+`.q` でROOTのモードから抜けられる。
 
-ROOTのグラフィックスが表示されることを確認する。
-
-画像
 
 ## 参照元
 [https://phst.hateblo.jp/entry/2019/04/10/102907](https://phst.hateblo.jp/entry/2019/04/10/102907)
