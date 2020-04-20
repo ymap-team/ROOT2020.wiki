@@ -147,10 +147,10 @@ $ sudo cmake ../root-6.20.04 -DCMAKE_INSTALL_PREFIX=/opt/root/6.20.04
 > -- Enabled support for:  asimage builtin_afterimage builtin_clang builtin_llvm builtin_lz4 builtin_lzma builtin_openssl builtin_pcre builtin_tbb builtin_vdt builtin_xxhash builtin_zstd clad dataframe exceptions gdml http imt mathmore mlp opengl pyroot roofit runtime_cxxmodules shared ssl tmva tmva-cpu tmva-pymva spectrum vdt x11
 
 
-makeする。 `-j 8` は並列化するためのもので、スレッド数に応じて数字を変えるか、分からない場合は sudo makeだけでよい。
+makeする。 `-j 8` は並列化するためのもので、スレッド数に応じて数字を変えるか、分からない場合は `make` だけでよい。
 makeはかなり時間がかかる。(当方の環境で8スレッド並列でやって1時間ほどかかった)
 ```
-$ sudo make -j 8
+$ make -j 8
 $ sudo make install
 ```
 
