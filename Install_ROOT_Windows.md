@@ -87,7 +87,7 @@ export DISPLAY=:0.0
 $ source ~/.bashrc
 ```
 
-マウスを追随する目ん玉が表示されればOK。
+xeyesでマウスを追随する目ん玉が表示されればOK。
 
 ```
 $ xeyes
