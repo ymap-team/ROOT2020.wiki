@@ -111,7 +111,7 @@ $ mkdir root_build
 $ cd root_build
 $ pwd
 $ wget https://root.cern/download/root_v6.20.04.source.tar.gz
-$ sudo tar zxvf root_v6.20.04.source.tar.gz
+$ tar zxvf root_v6.20.04.source.tar.gz
 $ mkdir build
 $ ls
 # build  root-6.20.04  root_v6.20.04.source.tar.gz と出力されるはず
@@ -195,7 +195,7 @@ $ root
 ## ROOTの削除方法
 
 ```
-$ rm -rf /opt/root/6.20.04
+$ sudo rm -rf /opt/root/6.20.04
 $ cd ~
 $ rm -rf root_build/
 ```
