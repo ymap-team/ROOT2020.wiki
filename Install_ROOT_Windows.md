@@ -191,5 +191,22 @@ $ root
 `.q` でROOTのモードから抜けられる。
 
 
+## ROOTの削除方法
+
+```
+$ rm -rf /opt/root/6.20.04
+$ rm -rf root_build/
+```
+
+`~/.bashrc` からROOT関連の記述を削除する
+
+## Ubuntuの削除方法
+
+「Win+R」で「cmd」を起動し、以下のコマンドを実行する。
+
+```
+wsl --unregister Ubuntu-18.04
+```
+
 ## 参照元
 [https://phst.hateblo.jp/entry/2019/04/10/102907](https://phst.hateblo.jp/entry/2019/04/10/102907)
