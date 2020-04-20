@@ -14,7 +14,7 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-L
 
 再起動が必要。
 
-[Microsoft Store](https://www.microsoft.com/ja-jp/p/ubuntu-1804-lts/9n9tngvndl3q)から「Ubuntu 18.04 LTS」をインストールする
+[Microsoft Store](https://www.microsoft.com/ja-jp/p/ubuntu-1804-lts/9n9tngvndl3q)から「Ubuntu 18.04 LTS」をインストールする。色々とサインインを求められるが無視して良い。
 
 スタート画面からUbuntuの端末を起動する。
 
