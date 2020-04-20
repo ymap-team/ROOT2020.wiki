@@ -106,6 +106,7 @@ $ xeyes
 
 ROOTのソースコードをホームディレクトリにダウンロードし、展開する。
 ```
+$ cd ~
 $ mkdir root_build
 $ cd root_build
 $ pwd
@@ -195,6 +196,7 @@ $ root
 
 ```
 $ rm -rf /opt/root/6.20.04
+$ cd ~
 $ rm -rf root_build/
 ```
 
