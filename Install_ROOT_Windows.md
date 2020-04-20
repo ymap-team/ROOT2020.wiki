@@ -133,7 +133,7 @@ $ sudo apt -y install libgsl-dev
 cmakeする
 
 ```
-sudo cmake ../root-6.20.04 -DCMAKE_INSTALL_PREFIX=/opt/root/6.20.04
+sudo cmake ../root-6.20.04 -DCMAKE_INSTALL_PREFIX=/opt/root/6.20.04 -P cmake_install.cmake
 sudo mkdir -p /opt/root/6.20.04
 ```
 
@@ -147,8 +147,8 @@ sudo make -j 8
 
 ```
 export ROOTSYS=/opt/root/6.20.04
-cd $ROOTSYS/bin
-source thisroot.sh
+cd $ROOTSYS
+source bin/thisroot.sh
 cd - > /dev/null
 ```
 
@@ -167,13 +167,13 @@ root -b
 
 以下のように表示されればOK
 ```
-   ------------------------------------------------------------
-  | Welcome to ROOT 6.18/04                  https://root.cern |
-  |                               (c) 1995-2019, The ROOT Team |
-  | Built for linuxx8664gcc on Oct 19 2019, 22:09:00           |
-  | From tag , 11 September 2019                               |
-  | Try '.help', '.demo', '.license', '.credits', '.quit'/'.q' |
-   ------------------------------------------------------------
+   ------------------------------------------------------------------
+  | Welcome to ROOT 6.20/04                        https://root.cern |
+  | (c) 1995-2020, The ROOT Team; conception: R. Brun, F. Rademakers |
+  | Built for linuxx8664gcc on Apr 01 2020, 08:28:48                 |
+  | From tags/v6-20-04@v6-20-04                                      |
+  | Try '.help', '.demo', '.license', '.credits', '.quit'/'.q'       |
+   ------------------------------------------------------------------
 ```
 
 `.q` でROOTのモードから抜けられる。次に、ROOTをグラフィックありで起動してみる。
