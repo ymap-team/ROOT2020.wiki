@@ -133,15 +133,13 @@ $ sudo apt -y install libgsl-dev
 cmakeする
 
 ```
-$ sudo cmake ../root-6.20.04 -DCMAKE_INSTALL_PREFIX=/opt/root/6.20.04
-$ sudo mkdir -p /opt/root/6.20.04
+$ sudo cmake ../root-6.20.04 -DCMAKE_INSTALL_PREFIX=/opt/root/6.20.04 -P cmake_install.cmake
 ```
 
 makeする。 `-j 8` は並列化するためのもので、スレッド数に応じて数字を変えるか、分からない場合は sudo makeだけでよい。
 makeはかなり時間がかかる。(当方の環境で8スレッド並列でやって1時間ほどかかった)
 ```
 $ sudo make -j 8
-$ sudo make install
 ```
 
 `~/.bashrc` にROOTのパスを通すため、以下のように追記する。
