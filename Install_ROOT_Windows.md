@@ -98,7 +98,7 @@ xeyesでマウスを追随する目ん玉が表示されればOK。
 ```
 $ xeyes
 ```
-## ROOT6をPython付きでビルドする
+## ROOT6をビルド・インストールする
 
 詳細は[CERNのBuilding ROOT](https://root.cern.ch/building-root)を参考にして欲しい。
 
