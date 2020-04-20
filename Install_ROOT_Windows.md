@@ -46,6 +46,12 @@ DISTRIB_CODENAME=bionic
 DISTRIB_DESCRIPTION="Ubuntu 18.04.4 LTS"
 ```
 
+パッケージのリポジトリの参照先を地理的に近い場所に変更する。
+
+```
+$ sudo sed -i.bak -e 's%http://[^ ]\+%mirror://mirrors.ubuntu.com/mirrors.txt%g' /etc/apt/sources.list
+```
+
 下記のコマンドでインストールパッケージをアップデートする。 `-y` は途中のYes/No質問を自動で全てYesにするオプション。
 
 ```
