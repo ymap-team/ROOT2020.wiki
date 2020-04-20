@@ -14,14 +14,11 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-L
 
 再起動が必要。
 
-Microsoft Storeから「Ubuntu 18.04 LTS」をインストールする
-
-[https://www.microsoft.com/ja-jp/p/ubuntu-1804-lts/9n9tngvndl3q](https://www.microsoft.com/ja-jp/p/ubuntu-1804-lts/9n9tngvndl3q)
-
+[Microsoft Store](https://www.microsoft.com/ja-jp/p/ubuntu-1804-lts/9n9tngvndl3q)から「Ubuntu 18.04 LTS」をインストールする
 
 スタート画面からUbuntuの端末を起動する。
 
-画像1
+![Ubuntu](https://user-images.githubusercontent.com/18530814/79756696-f7bc6800-8355-11ea-9d4d-45d0449a9978.png)
 
 
 初期化にしばらくかかる。ユーザー名を決め、パスワードを入れる。
@@ -30,12 +27,15 @@ Microsoft Storeから「Ubuntu 18.04 LTS」をインストールする
 
 このように実行すると、Windows側のホームディレクトリ「C:\Users\YourName」内をカレントディレクトリ(cd)として実行できる。
 
+上のタイトルバーを右クリックして、プロパティ->オプションから、Ctrl+Shift+C/Vをコピー/貼り付けとして使用するはONにしておく。
+
+
 ## 事前の準備
 
-Ubuntuのバージョンを確認しておく。以下、断りのない限りUbuntuの端末上のコマンドである。
+Ubuntuのバージョンを確認しておく。以下、`$`から始まるコマンドは、断りのない限りUbuntuの端末上のコマンドである。`$`は入力する必要はない。
 
 ```
-cat /etc/lsb-release
+$ cat /etc/lsb-release
 ```
 
 結果:
@@ -49,84 +49,91 @@ DISTRIB_DESCRIPTION="Ubuntu 18.04.4 LTS"
 下記のコマンドでインストールパッケージをアップデートする。 `-y` は途中のYes/No質問を自動で全てYesにするオプション。
 
 ```
-sudo apt -y update
+$ sudo apt -y update
 ```
 
 アップグレードする
 ```
-sudo apt -y upgrade
+$ sudo apt -y upgrade
 ```
 
 下記のコマンドでビルドツール（パッケージ）を一括でインストール。gccやmakeなどがインストールされる。
 
 ```
-sudo apt -y install build-essential cmake
+$ sudo apt -y install build-essential cmake
 ```
 
 ## GUIを使えるようにする
 
-Windows側にX-Serverをインストールする。
+Windows側にX-Serverとして[VcXsrv](https://sourceforge.net/projects/vcxsrv/)をインストールする。インストール前に色々警告が出るが無視する。
 
-[https://sourceforge.net/projects/vcxsrv/](https://sourceforge.net/projects/vcxsrv/)
+スタートメニューから、VcXsrv (メニュー上ではVcXsrv->XLaunch)を起動する。何も考えずに次へ->次へ->次へ->完了。UbuntuでGUIを使う前に、必ずVcXsrvの起動を確認しておく。
 
-VcXsrv (スタートメニュー上ではXLaunchとなってる)を起動する。
-
-何も考えずに次へ->次へ->次へ->完了。
-
-xfce4パッケージをインストールする。
+Ubuntu上で、xfce4パッケージをインストールする。
 
 ```
-sudo apt -y install xfce4-terminal xfce4
+$ sudo apt -y install xfce4-terminal xfce4
 ```
 
-`~/.bash_profile` を開き、以下の記述を末尾に追加する。`~/.bash_profile` を開くには、 `nano ~/.bash_profile` が便利だろう。
+`~/.bashrc` を開き、以下の記述を末尾に追加する。`~/.bashrc` を開くには、 `$ nano ~/.bashrc` が便利だろう。
 
 ```
 export DISPLAY=:0.0
 ```
-再読み込みする。
-```
-source ~/.bash_profile
-```
+追加したら、「Ctrl+X」「Y」「Enter」で保存する。
 
-xeyesが表示されればOK。
+`~/.bashrc` を再読み込みする。
 ```
-xeyes
+$ source ~/.bashrc
 ```
 
+マウスを追随する目ん玉が表示されればOK。
 
-## Python3でROOTを動かしたい人のための、ROOTバージョン6のコンパイル方法
-
-Python3で動かす必要のない人は、後述の方が楽かつ速い。
-
-[奥村氏のテキスト](https://github.com/akira-okumura/RHEA/releases)を参考に、ROOT v6.18.04 をコンパイル方法を説明する。
-
-
-ROOTのソースコードをホームディレクトリにダウンロードする。
 ```
-cd ~
-wget https://root.cern/download/root_v6.18.04.source.tar.gz
+$ xeyes
 ```
+## ROOT6をPython付きでビルドする
 
-/use/local へ移動し、管理者権限でROOTのソースコードを展開
+詳細は[CERNのBuilding ROOT](https://root.cern.ch/building-root)を参考にして欲しい。
+
+水越氏のテキストを参考に、ROOT v6.20.04 をコンパイル方法を説明する。
+
+ROOTのソースコードをホームディレクトリにダウンロードし、展開する。
 ```
-cd /usr/local
-sudo tar zxvf ~/root_v6.18.04.source.tar.gz
+$ mkdir root_build
+$ cd root_build
+$ pwd
+$ wget https://root.cern/download/root_v6.20.04.source.tar.gz
+$ sudo tar zxvf root_v6.20.04.source.tar.gz
+$ mkdir build
+$ ls
+# build  root-6.20.04  root_v6.20.04.source.tar.gz と出力されるはず
+$ cd build/
 ```
 
 コンパイルに必要な各種パッケージを導入する。
-詳細は、[UbuntuでROOTをコンパイルするためにで必要なパッケージ](https://root.cern.ch/build-prerequisites#ubuntu)を確認されたし。Ubuntu16までとなっているが、18系もそう大差はないように思われる。
+
+そもそもcmakeに必要なパッケージ5つ
+```
+$ sudo apt -y install python3-dev libx11-dev libxpm-dev libxft-dev libxext-dev
+```
+
+OpenGLを使うために必要なパッケージ5つ
 
 ```
-sudo apt -y install libx11-dev libxpm-dev libxft-dev libxext-dev libgsl0-dev python3-dev libgl1-mesa-dev freeglut3-dev libgl2ps-dev
+$ sudo apt -y install libglu1-mesa-dev freeglut3-dev libgl2ps-dev libglew-dev libftgl-dev
 ```
 
-cmakeをビルドする用のディレクトリを作成し、python3付きでコンパイルcmakeする
+mathmoreを使うために必要なパッケージ1つ
 
 ```
-sudo mkdir root-6.18.04/cmake_build
-cd root-6.18.04/cmake_build
-sudo cmake ../ -DPYTHON_EXECUTABLE=/usr/bin/python3
+$ sudo apt -y install libgsl-dev
+```
+
+cmakeする
+
+```
+sudo cmake ../root-6.20.04 -DCMAKE_INSTALL_PREFIX=/opt/root/6.20/04
 ```
 
 makeする。 `-j 8` は並列化するためのもので、スレッド数に応じて数字を変えるか、分からない場合は sudo makeだけでよい。
@@ -135,20 +142,19 @@ makeはかなり時間がかかる。(当方の環境で8スレッド並列で�
 sudo make -j 8
 ```
 
-`~/.bash_profile` にROOTのパスを通すため、以下のように記述する。
+`~/.bashrc` にROOTのパスを通すため、以下のように追記する。
 
 ```
-cd /usr/local/root-6.18.04/cmake_build
-source bin/thisroot.sh
+export ROOTSYS=/opt/root/6.20.04
+cd $ROOTSYS/bin
+source thisroot.sh
 cd - > /dev/null
 ```
 
-`~/.bash_profile` を再読み込み
+`~/.bashrc` を再読み込み
 ```
-source ~/.bash_profile
+source ~/.bashrc
 ```
-
-次のセクションを飛ばして、ROOTの起動の確認へ。
 
 ## ROOTの起動の確認
 
@@ -178,17 +184,6 @@ root
 ROOTのグラフィックスが表示されることを確認する。
 
 画像
-
-## Windows上のUbuntuの実体
-
-Ubuntuの実体は、下記ディレクトリ内の `CanonicalGroupLimited.Ubuntu` で始まるフォルダの `LocalState\rootfs` にある。
-
-> %UserProfile%\AppData\Local\Packages
-
-あるものの、ここを直接触ることはやめたほうが良い。
-
-## 更新履歴
-OpenGLを使うために、 インストールするパッケージリストに　`libgl1-mesa-dev` `freeglut3-dev` `libgl2ps-dev` を追加
 
 ## 参照元
 [https://phst.hateblo.jp/entry/2019/04/10/102907](https://phst.hateblo.jp/entry/2019/04/10/102907)
