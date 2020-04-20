@@ -6,7 +6,7 @@ WindowsにUbuntuをインストールする。
 
 Microsoft公式の解説: [https://docs.microsoft.com/ja-jp/windows/wsl/install-win10](https://docs.microsoft.com/ja-jp/windows/wsl/install-win10)
 
-管理者のPowerShellでコマンドを実行する
+PowerShellを管理者で起動し、以下のコマンドを実行する
 
 ```
 Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux
