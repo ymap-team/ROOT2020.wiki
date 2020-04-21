@@ -1,4 +1,4 @@
-**編集中・デバッグ中です。バグを見つけた人は[#quasi_begginer](https://app.slack.com/client/T01131NQN5S/C012JAT7BUZ/)で報告してください**
+**バグを見つけた人は[#quasi_begginer](https://app.slack.com/client/T01131NQN5S/C012JAT7BUZ/)で報告してください**
 
 ## Ubuntu 18.04 LTSのインストール
 
