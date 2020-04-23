@@ -1,5 +1,5 @@
 バグ・間違いを見つけた人は[#quasi_begginer](https://app.slack.com/client/T01131NQN5S/C012JAT7BUZ/)で報告してください。
-途中でうまくいかなかった人は [#lecture-day0](https://app.slack.com/client/T01131NQN5S/C012USYR108)で報告してください。
+途中でうまくいかなかった人は [#lecture-day0](https://app.slack.com/client/T01131NQN5S/C012USYR108)で質問してください。
 
 ## Ubuntu 18.04 LTSのインストール
 
