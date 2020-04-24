@@ -39,3 +39,6 @@ Windows側でまともな端末を使えるようになりつつある。まだ�
 https://github.com/microsoft/terminal/releases
 
 「Win+R」からwtで起動できる。この設定は「アプリ実行エイリアス」で確認できる。
+
+詳しい使い方:
+https://www.atmarkit.co.jp/ait/articles/2003/09/news021.html
