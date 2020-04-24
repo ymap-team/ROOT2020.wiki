@@ -22,7 +22,7 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-L
 ![Ubuntu](https://user-images.githubusercontent.com/18530814/79756696-f7bc6800-8355-11ea-9d4d-45d0449a9978.png)
 
 
-初期化にしばらくかかる。ユーザー名を決め、パスワードを入れる。
+初期化にしばらくかかる。ユーザー名を決め、パスワードを入れる。端末上でパスワードはセキュリティの都合で表示されないが、正しく入力すれば良い。
 
 2回目以降に起動するときは、「Windowsキー+R」からファイル名を指定して実行で「wsl」と入れて実行する。
 
