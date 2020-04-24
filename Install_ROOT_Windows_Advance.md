@@ -1,0 +1,27 @@
+## Windowsセキュリティを無効にする
+
+ROOTをビルドするフォルダをセキュリティの対象外にするとビルドが早くなるという報告があった。
+
+Windowsセキュリティ(盾のマーク)->ウイルスと脅威の防止->設定の管理->除外の追加または削除->除外の追加->フォルダ
+
+から、以下のフォルダを指定してOKとする
+
+```
+%LOCALAPPDATA%\Packages\CanonicalGroupLimited.Ubuntu18.04onWindows_79rhkp1fndgsc\LocalState\rootfs
+```
+## ROOTのビルド済みバイナリを使う
+
+どうしても自分でビルド出来ない場合は、配布されているビルド済みバイナリを使う。以下の感じでやればいいが、書いた人のLinux能力が低いので適宜改善されたし。
+
+```
+$ sudo rm -rf /opt/root/6.20.04
+$ sudo mkdir /opt/root
+$ cd /opt/root/
+$ sudo wget https://root.cern/download/root_v6.20.04.Linux-ubuntu18-x86_64-gcc7.5.tar.gz
+$ sudo tar zxvf root_v6.20.04.Linux-ubuntu18-x86_64-gcc7.5.tar.gz
+$ sudo mv root 6.20.04
+$ sudo rm root_v6.20.04.Linux-ubuntu18-x86_64-gcc7.5.tar.gz
+```
+
+その後、[ROOT6をビルド・インストールする](https://github.com/ymap-team/ROOT2020/wiki/Install_ROOT_Windows#root6%E3%82%92%E3%83%93%E3%83%AB%E3%83%89%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B)の`~/.bashrc` にROOTのパスを通すため、以下のように追記する。から続ける。
+
