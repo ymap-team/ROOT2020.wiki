@@ -32,3 +32,10 @@ $ sudo rm root_v6.20.04.Linux-ubuntu18-x86_64-gcc7.5.tar.gz
 
 その後、[ROOT6をビルド・インストールする](https://github.com/ymap-team/ROOT2020/wiki/Install_ROOT_Windows#root6%E3%82%92%E3%83%93%E3%83%AB%E3%83%89%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B)の`~/.bashrc` にROOTのパスを通すため、以下のように追記する。から続ける。
 
+## Windows Terminal
+
+Windows側でまともな端末を使えるようになりつつある。まだプレビュー版。
+
+https://github.com/microsoft/terminal/releases
+
+「Win+R」からwtで起動できる。この設定は「アプリ実行エイリアス」で確認できる。
