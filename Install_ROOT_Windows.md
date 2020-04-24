@@ -220,5 +220,18 @@ wsl --unregister Ubuntu-18.04
 wsl --export Ubuntu-18.04 ./Ubuntu-18.04.tar
 ```
 
+
+## パッケージのインストールコマンド一覧
+
+```
+sudo apt -y update
+sudo apt -y upgrade
+sudo apt -y install build-essential cmake
+sudo apt -y install xfce4-terminal xfce4
+sudo apt -y install python3-dev libx11-dev libxpm-dev libxft-dev libxext-dev
+sudo apt -y install libglu1-mesa-dev freeglut3-dev libgl2ps-dev libglew-dev libftgl-dev
+sudo apt -y install libgsl-dev
+```
+
 ## 参照元
 [https://phst.hateblo.jp/entry/2019/04/10/102907](https://phst.hateblo.jp/entry/2019/04/10/102907)
