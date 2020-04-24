@@ -42,3 +42,9 @@ https://github.com/microsoft/terminal/releases
 
 詳しい使い方:
 https://www.atmarkit.co.jp/ait/articles/2003/09/news021.html
+
+## ターミナル上のショートカット
+
+https://qiita.com/akito/items/d09a2d5b36d4cf7bac6d
+
+Ubuntuのデフォルトのターミナル bash を使う時のもの。覚えておくと便利よ
