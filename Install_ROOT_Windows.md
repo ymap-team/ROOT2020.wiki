@@ -141,7 +141,7 @@ $ sudo apt -y install libgsl-dev
 cmakeする
 
 ```
-$ sudo cmake ../root-6.20.04 -DCMAKE_INSTALL_PREFIX=/opt/root/6.20.04
+$ cmake ../root-6.20.04 -DCMAKE_INSTALL_PREFIX=/opt/root/6.20.04
 ```
 
 最後の方で以下のように出力されてれば成功
