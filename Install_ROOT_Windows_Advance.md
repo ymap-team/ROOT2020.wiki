@@ -47,4 +47,13 @@ https://www.atmarkit.co.jp/ait/articles/2003/09/news021.html
 
 https://qiita.com/akito/items/d09a2d5b36d4cf7bac6d
 
-Ubuntuのデフォルトのターミナル bash を使う時のもの。覚えておくと便利よ
+Ubuntuのデフォルトのターミナル bash を使う時のもの。覚えておくと便利
+
+## pythonコマンドでpython3を呼ぶ
+
+Windowsではpython3系をインストールすると、python.exeとしてインストールされるため、PATHを通せば`python`コマンドで呼ぶことができる。しかし、Linuxではパッケージ管理の経緯からpython3系は`python`コマンドではなく`python3`コマンドで呼ぶことになっている。Windowsと同じように`python`で`python3`を呼ぶには、`~/.bashrc`にエイリアスを書くのが良い
+
+```
+alias python=python3
+alias pip=pip3
+```
