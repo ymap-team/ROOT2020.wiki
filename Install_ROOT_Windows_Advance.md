@@ -53,7 +53,20 @@ Ubuntuのデフォルトのターミナル bash を使う時のもの。覚え�
 
 Windowsではpython3系をインストールすると、python.exeとしてインストールされるため、PATHを通せば`python`コマンドで呼ぶことができる。しかし、Linuxではパッケージ管理の経緯からpython3系は`python`コマンドではなく`python3`コマンドで呼ぶことになっている。Windowsと同じように`python`で`python3`を呼ぶには、`~/.bashrc`にエイリアスを書くのが良い
 
-```
+```sh
 alias python=python3
 alias pip=pip3
+```
+
+## bashの冗長なパス表記を短くする
+
+`~/.bashrc` を以下のように修正すると良いらしい。参照 https://qiita.com/fugee/items/8ccd0439cf197cfce0aa
+```sh
+if [ "$color_prompt" = yes ]; then
+#    PS1='${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ '
+     PS1='${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@:\[\033[01;34m\]\W\[\033[00m\]\$ '
+else
+#    PS1='${debian_chroot:+($debian_chroot)}\u@\h:\w\$ '
+    PS1='${debian_chroot:+($debian_chroot)}\u@\W\$ '
+fi
 ```
