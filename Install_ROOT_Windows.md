@@ -82,7 +82,7 @@ Ubuntu上で、xfce4パッケージをインストールする。
 $ sudo apt -y install xfce4-terminal xfce4
 ```
 
-`~/.bashrc` を開き、以下の記述を末尾に追加する。`~/.bashrc` を開くには、 `$ nano ~/.bashrc` が便利だろう。
+`~/.bashrc` を開き、以下の記述を末尾に追加(追記)する。`~/.bashrc` を開くには、 `$ nano ~/.bashrc` が便利だろう。
 
 ```
 export DISPLAY=:0.0
@@ -155,7 +155,7 @@ $ make -j 8
 $ sudo make install
 ```
 
-`~/.bashrc` にROOTのパスを通すため、以下のように追記する。
+ROOTのパスを通すため、`~/.bashrc`に以下の4行を追記する。
 
 ```
 export ROOTSYS=/opt/root/6.20.04
