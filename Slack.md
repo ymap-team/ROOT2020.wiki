@@ -2,7 +2,7 @@
 
 リンク
 
-https://join.slack.com/t/ymaproot/shared_invite/zt-d8n4g1xc-siXHBGVETbznkZWitvhswA
+https://join.slack.com/t/ymaproot/shared_invite/zt-e2592qlg-9lyWd6gN9LPLp98VCuU97Q
 
 へアクセスします。ROOT講習会の登録フォームで入力したメールアドレスを入力します。しばらくするとメールが届きます。
 
