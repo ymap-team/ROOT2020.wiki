@@ -70,3 +70,23 @@ else
     PS1='${debian_chroot:+($debian_chroot)}\u@\W\$ '
 fi
 ```
+
+## Ubuntuを日本語化する
+
+扱いやすいように、言語設定と、マニュアルを日本語化する。
+
+https://qiita.com/valzer0/items/d7166a27c156b0699655
+
+https://linuxfan.info/ubuntu-debian-ja-manpages
+
+```
+sudo apt install -y language-pack-ja-base language-pack-ja ibus-mozc
+echo 'export LANG=ja_JP.UTF-8' >> ~/.bashrc
+echo 'export LANGUAGE="ja_JP:ja"' >> ~/.bashrc
+source ~/.bashrc
+sudo apt install -y manpages-ja manpages-ja-dev
+locale
+# LANG=ja_JP.UTF-8 などとなってるはず
+man apt
+# 日本語での解説が出てくるはず
+```
