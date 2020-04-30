@@ -90,3 +90,10 @@ locale
 man apt
 # 日本語での解説が出てくるはず
 ```
+
+## ccmakeを使う
+
+```
+$ sudo apt install cmake-curses-gui
+$ ccmake ../root-6.20.04 -DCMAKE_INSTALL_PREFIX=/opt/root/6.20.04
+```
