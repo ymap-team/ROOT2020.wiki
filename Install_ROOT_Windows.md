@@ -3,7 +3,7 @@
 
 ## Ubuntu 18.04 LTSのインストール
 
-WindowsにUbuntuをインストールする。既にインストール済みの人は、一度Ubuntuを削除してからインストールすることを強く勧める。 [#Windows 10からUbuntuを削除したいとき](https://github.com/ymap-team/ROOT2020/wiki/Install_ROOT_Windows#windows-10%E3%81%8B%E3%82%89ubuntu%E3%82%92%E5%89%8A%E9%99%A4%E3%81%97%E3%81%9F%E3%81%84%E3%81%A8%E3%81%8D) 参照
+WindowsにUbuntuをインストールする。既にインストール済みの人は、一度Ubuntuを削除してからインストールすることを勧める。 [#Windows 10からUbuntuを削除したいとき](https://github.com/ymap-team/ROOT2020/wiki/Install_ROOT_Windows#windows-10%E3%81%8B%E3%82%89ubuntu%E3%82%92%E5%89%8A%E9%99%A4%E3%81%97%E3%81%9F%E3%81%84%E3%81%A8%E3%81%8D) 参照
 
 Microsoft公式の解説: [https://docs.microsoft.com/ja-jp/windows/wsl/install-win10](https://docs.microsoft.com/ja-jp/windows/wsl/install-win10)
 
