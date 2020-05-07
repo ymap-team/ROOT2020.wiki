@@ -18,6 +18,9 @@ YMAP イベントページ http://www.icrr.u-tokyo.ac.jp/YMAP/event/root2020/ind
 * 資料 [root_lec_2020_mzks_day0_ver1.pdf](https://github.com/ymap-team/ROOT2020/files/4536961/root_lec_2020_mzks_day0_ver1.pdf)
 
 ### 第1回 5月7日(木) 16:00-18:00
+* 講師 水越彗太
+* 資料 [root_lec_2020_mzks_day1_ver1_1](https://github.com/ymap-team/ROOT2020/files/4591217/root_lec_2020_mzks_day1_ver1_1.pdf)
+
 ### 第2回 5月14日(木) 16:00-18:00
 ### 第3回 5月21日(木) 16:00-18:00
 ### 第4回 5月28日(木) 16:00-18:00
