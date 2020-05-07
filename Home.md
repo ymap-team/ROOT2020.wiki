@@ -16,6 +16,7 @@ YMAP イベントページ http://www.icrr.u-tokyo.ac.jp/YMAP/event/root2020/ind
 ### 第0回 4月30日(木) 16:00-18:00
 * 講師 水越彗太
 * 資料 [root_lec_2020_mzks_day0_ver1.pdf](https://github.com/ymap-team/ROOT2020/files/4536961/root_lec_2020_mzks_day0_ver1.pdf)
+* 最大接続数(≒参加者) 121人
 
 ### 第1回 5月7日(木) 16:00-18:00
 * 講師 水越彗太
