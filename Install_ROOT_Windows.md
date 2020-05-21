@@ -75,7 +75,7 @@ $ sudo apt -y install build-essential cmake
 
 Windows側にX-Serverとして[VcXsrv](https://sourceforge.net/projects/vcxsrv/)をインストールする。インストール前に色々警告が出るが無視する。
 
-スタートメニューから、VcXsrv (メニュー上ではVcXsrv->XLaunch)を起動する。何も考えずに次へ->次へ->次へ->完了。UbuntuでGUIを使う前に、必ずVcXsrvの起動を確認しておく。
+スタートメニューから、VcXsrv (メニュー上ではVcXsrv->XLaunch)を起動する。何も考えずに次へ->次へ->次へ->完了。
 
 Ubuntu上で、xfce4パッケージをインストールする。
 
@@ -100,6 +100,9 @@ xeyesでマウスを追随する目ん玉が表示されればOK。
 ```
 $ xeyes
 ```
+
+注: Ubuntu上のROOTでグラフを表示させるなどのGUIを使う前に、必ずVcXsrv(VcXsrv->XLaunch)の起動を確認しておく。確認方法はタスクバーで「X」っぽい表示のアイコンがあることを確認する。`Can't open display: :0.0`というエラーが出たら上記の通りVcXsrvを起動する。
+
 ## ROOT6をビルド・インストールする
 
 詳細は[CERNのBuilding ROOT](https://root.cern.ch/building-root)を参考にして欲しい。
