@@ -29,6 +29,11 @@ YMAP イベントページ http://www.icrr.u-tokyo.ac.jp/YMAP/event/root2020/ind
 * 最大接続数(≒参加者) 116人
 
 ### 第3回 5月21日(木) 16:00-18:00
+* 講師 吉本雅浩・小原脩平
+* 前半の資料 [root_lec_2020_yoshimoto_day3part1_ver1.1.pdf](https://github.com/ymap-team/ROOT2020/files/4661522/root_lec_2020_yoshimoto_day3part1_ver1.1.pdf)
+* 後半の資料
+* 最大接続数(≒参加者) 105人
+
 ### 第4回 5月28日(木) 16:00-18:00
 ### 予備 6月4日(木) 16:00-18:00
 
