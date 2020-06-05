@@ -18,7 +18,36 @@ YMAP イベントページ http://www.icrr.u-tokyo.ac.jp/YMAP/event/root2020/ind
 
 講習会は以下の日程で行いました。録画した動画も配信中です。閲覧方法はSlack内で案内します。
 
-### ROOT講習会2020について 事前アンケート
+
+### 第0回 4月30日(木) 16:00-18:00
+* 講師 水越彗太
+* 資料 [root_lec_2020_mzks_day0_ver1.pdf](https://github.com/ymap-team/ROOT2020/files/4536961/root_lec_2020_mzks_day0_ver1.pdf)
+* 最大接続数(≒参加者) 121人
+
+
+### 第1回 5月7日(木) 16:00-18:00
+* 講師 水越彗太
+* 資料 [root_lec_2020_mzks_day1_ver1_1.pdf](https://github.com/ymap-team/ROOT2020/files/4591217/root_lec_2020_mzks_day1_ver1_1.pdf)
+* 最大接続数(≒参加者) 130人
+
+
+### 第2回 5月14日(木) 16:00-18:00
+* 講師 水越彗太
+* 資料 [root_lec_2020_mzks_day2_ver_1_3.pdf](https://github.com/ymap-team/ROOT2020/files/4642315/root_lec_2020_mzks_day2_ver_1_3.pdf)
+* 最大接続数(≒参加者) 116人
+
+### 第3回 5月21日(木) 16:00-18:00
+* 講師 吉本雅浩・小原脩平
+* 前半の資料 [root_lec_2020_yoshimoto_day3part1_ver1.1.pdf](https://github.com/ymap-team/ROOT2020/files/4661522/root_lec_2020_yoshimoto_day3part1_ver1.1.pdf)
+* 後半の資料 [root_lec_2020_obr_day3_ver1.pdf](https://github.com/ymap-team/ROOT2020/files/4708959/root_lec_2020_obr_day3_ver1.pdf)
+* 最大接続数(≒参加者) 105人
+### 第4回 5月28日(木) 16:00-18:00
+* 講師 小原脩平
+* 資料 [root_lec_2020_obr_day4_ver1.pdf](https://github.com/ymap-team/ROOT2020/files/4708957/root_lec_2020_obr_day4_ver1.pdf)
+* 最大接続数(≒参加者) 88人
+
+### アンケート結果
+#### ROOT講習会2020について 事前アンケート
 * 指導教官・先輩に勧められたのでとりあえず登録・受講した 58%
 * ROOTに限らず解析の基礎について学びたい 77%
 * 実験で必要なのでROOTの使い方を学びたい 63%
@@ -26,24 +55,15 @@ YMAP イベントページ http://www.icrr.u-tokyo.ac.jp/YMAP/event/root2020/ind
 * Pythonについて理解したい 36%
 * ROOT等について質問できる場として講習会後も活用したい 34%
 
-### 第0回 4月30日(木) 16:00-18:00
-* 講師 水越彗太
-* 資料 [root_lec_2020_mzks_day0_ver1.pdf](https://github.com/ymap-team/ROOT2020/files/4536961/root_lec_2020_mzks_day0_ver1.pdf)
-* 最大接続数(≒参加者) 121人
-
-#### 理解度チェック
+#### 第0回理解度チェック
 * ターミナルを開いた 95%
 * ターミナルでできること 90%
 * エディタでできること 82%
 * cmake & make & make install は何をしているのか 41%
 * source bin/thisroot.sh は何をしているのか 31%
 * ~/.bashrc の役割 35%
-### 第1回 5月7日(木) 16:00-18:00
-* 講師 水越彗太
-* 資料 [root_lec_2020_mzks_day1_ver1_1.pdf](https://github.com/ymap-team/ROOT2020/files/4591217/root_lec_2020_mzks_day1_ver1_1.pdf)
-* 最大接続数(≒参加者) 130人
 
-#### 理解度チェック
+#### 第1回理解度チェック
 * プログラミング言語の中でのC++の立ち位置。処理速度は?どの分野で使われるか? 89%
 * ROOTを動かすためには、最低限のC++の知識が必要である 92%
 * 質問の仕方、質問する場所について 90%
@@ -54,12 +74,7 @@ YMAP イベントページ http://www.icrr.u-tokyo.ac.jp/YMAP/event/root2020/ind
 * ROOTのマクロを作成し、実行できた 47%
 * 全体的に簡単だった!! 45%
 
-### 第2回 5月14日(木) 16:00-18:00
-* 講師 水越彗太
-* 資料 [root_lec_2020_mzks_day2_ver_1_3.pdf](https://github.com/ymap-team/ROOT2020/files/4642315/root_lec_2020_mzks_day2_ver_1_3.pdf)
-* 最大接続数(≒参加者) 116人
-
-#### 理解度チェック
+#### 第2回理解度チェック
 * 標準偏差の定義と意味 90%
 * 任意のマクロをエディタで開けた、エラーなく実行できた 87%
 * ヒストグラムとは何か 94%
@@ -70,13 +85,7 @@ YMAP イベントページ http://www.icrr.u-tokyo.ac.jp/YMAP/event/root2020/ind
 * 全体的に簡単だった! 21%
 * 質問があるので後で聞きます! 1%
 
-### 第3回 5月21日(木) 16:00-18:00
-* 講師 吉本雅浩・小原脩平
-* 前半の資料 [root_lec_2020_yoshimoto_day3part1_ver1.1.pdf](https://github.com/ymap-team/ROOT2020/files/4661522/root_lec_2020_yoshimoto_day3part1_ver1.1.pdf)
-* 後半の資料 [root_lec_2020_obr_day3_ver1.pdf](https://github.com/ymap-team/ROOT2020/files/4708959/root_lec_2020_obr_day3_ver1.pdf)
-* 最大接続数(≒参加者) 105人
-
-#### 理解度チェック
+#### 第3回理解度チェック
 * 第3回用の新しいソースコードをダウンロードできた 96%
 * 正規分布の使い所、±1σの範囲で何%になるかを説明できる 86%
 * 線形回帰を自分で計算できる 54%
@@ -87,12 +96,7 @@ YMAP イベントページ http://www.icrr.u-tokyo.ac.jp/YMAP/event/root2020/ind
 * 全体的に簡単だった! 17%
 * 質問があるので後で聞きます! 0%
 
-### 第4回 5月28日(木) 16:00-18:00
-* 講師 小原脩平
-* 資料 [root_lec_2020_obr_day4_ver1.pdf](https://github.com/ymap-team/ROOT2020/files/4708957/root_lec_2020_obr_day4_ver1.pdf)
-* 最大接続数(≒参加者) 88人
-
-#### 理解度チェック
+#### 第4回理解度チェック
 * .root のファイルを開けた 100%
 * TTreeの中身を見れた 96%
 * TTreeから直接ヒストグラムを描画できた 96%
