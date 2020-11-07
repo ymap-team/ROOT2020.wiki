@@ -127,7 +127,7 @@ $ cd build/
 
 そもそもcmakeに必要なパッケージ5つ
 ```
-$ sudo apt -y install python3-dev libx11-dev libxpm-dev libxft-dev libxext-dev
+$ sudo apt -y install python3-dev libx11-dev libxpm-dev libxft-dev libxext-dev libssl-dev
 ```
 
 OpenGLを使うために必要なパッケージ5つ
