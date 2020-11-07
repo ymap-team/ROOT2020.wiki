@@ -149,7 +149,7 @@ $ cmake ../root-6.22.02 -DCMAKE_INSTALL_PREFIX=/opt/root/6.22.02
 ```
 
 最後の方で以下のように出力されてれば成功
-> -- Enabled support for:  asimage builtin_afterimage builtin_clang builtin_llvm builtin_lz4 builtin_lzma builtin_openssl builtin_pcre builtin_tbb builtin_vdt builtin_xxhash builtin_zstd clad dataframe exceptions gdml http imt mathmore mlp opengl pyroot roofit runtime_cxxmodules shared ssl tmva tmva-cpu tmva-pymva spectrum vdt x11
+> -- Enabled support for:  asimage builtin_afterimage builtin_clang builtin_llvm builtin_lz4 builtin_lzma builtin_openssl builtin_pcre builtin_tbb builtin_vdt builtin_xrootd builtin_xxhash builtin_zstd clad dataframe exceptions gdml http imt mathmore mlp opengl pyroot roofit runtime_cxxmodules shared ssl tmva tmva-cpu spectrum vdt x11 xrootd
 
 
 makeする。自分のパソコンのCPUのスレッド数が分かる場合は、`$ make -j n_thread`とする。例えば8スレッドある場合は`$ make -j 8`とする。makeはかなり時間がかかる。(当方の環境で`-j 8`を付けても1時間ほどかかった)
