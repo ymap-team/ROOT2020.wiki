@@ -19,8 +19,7 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-L
 
 スタート画面からUbuntuの端末を起動する。
 
-
-![Ubuntu](https://user-images.githubusercontent.com/18530814/79756696-f7bc6800-8355-11ea-9d4d-45d0449a9978.png)
+![Ubuntu](https://user-images.githubusercontent.com/18530814/98440615-112fd080-213d-11eb-8911-8e638b0ae283.png)
 
 
 初期化にしばらくかかる。ユーザー名を決め、パスワードを入れる。端末上でパスワードはセキュリティの都合で表示されないが、正しく入力すれば良い。
@@ -44,9 +43,9 @@ $ cat /etc/lsb-release
 結果:
 ```
 DISTRIB_ID=Ubuntu
-DISTRIB_RELEASE=18.04
-DISTRIB_CODENAME=bionic
-DISTRIB_DESCRIPTION="Ubuntu 18.04.4 LTS"
+DISTRIB_RELEASE=20.04
+DISTRIB_CODENAME=focal
+DISTRIB_DESCRIPTION="Ubuntu 20.04.1 LTS"
 ```
 
 パッケージのリポジトリの参照先を地理的に近い場所に変更する。
@@ -78,7 +77,7 @@ Windows側にX-Serverとして[VcXsrv](https://sourceforge.net/projects/vcxsrv/)
 
 スタートメニューから、VcXsrv (メニュー上ではVcXsrv->XLaunch)を起動する。何も考えずに次へ->次へ->次へ->完了。
 
-Ubuntu上で、xfce4パッケージをインストールする。
+Ubuntu上で、xfce4パッケージをインストールする。途中で dgm3 か lightdm と聞かれるが、dgm3で良いだろう。
 
 ```
 $ sudo apt -y install xfce4-terminal xfce4
@@ -108,7 +107,7 @@ $ xeyes
 
 詳細は[CERNのBuilding ROOT](https://root.cern.ch/building-root)を参考にして欲しい。
 
-水越氏のテキストを参考に、ROOT v6.20.04 をコンパイル方法を説明する。
+水越氏のテキストを参考に、ROOT v6.22.02 をコンパイル方法を説明する。
 
 ROOTのソースコードをホームディレクトリにダウンロードし、展開する。
 ```
@@ -116,11 +115,11 @@ $ cd ~
 $ mkdir root_build
 $ cd root_build
 $ pwd
-$ wget https://root.cern/download/root_v6.20.04.source.tar.gz
-$ tar zxvf root_v6.20.04.source.tar.gz
+$ wget https://root.cern/download/root_v6.22.02.source.tar.gz
+$ tar zxvf root_v6.22.02.source.tar.gz
 $ mkdir build
 $ ls
-# build  root-6.20.04  root_v6.20.04.source.tar.gz と出力されるはず
+# build  root-6.22.02  root_v6.22.02.source.tar.gz と出力されるはず
 $ cd build/
 ```
 
@@ -146,7 +145,7 @@ $ sudo apt -y install libgsl-dev
 cmakeする
 
 ```
-$ cmake ../root-6.20.04 -DCMAKE_INSTALL_PREFIX=/opt/root/6.20.04
+$ cmake ../root-6.22.02 -DCMAKE_INSTALL_PREFIX=/opt/root/6.22.02
 ```
 
 最後の方で以下のように出力されてれば成功
@@ -165,7 +164,7 @@ $ sudo make install
 ROOTのパスを通すため、`~/.bashrc`に以下の4行を追記する。
 
 ```
-export ROOTSYS=/opt/root/6.20.04
+export ROOTSYS=/opt/root/6.22.02
 cd $ROOTSYS
 source bin/thisroot.sh
 cd - > /dev/null
@@ -206,7 +205,7 @@ ROOTのインタラクティブモード内で、`.demo` を実行し、`Help De
 何らかのトラブルが起きて、ROOTを削除したい場合、Ubuntu内で以下のコマンドを実行する。
 
 ```
-$ sudo rm -rf /opt/root/6.20.04
+$ sudo rm -rf /opt/root/6.22.02
 $ cd ~
 $ rm -rf root_build/
 ```
@@ -218,13 +217,13 @@ $ rm -rf root_build/
 何らかのトラブルが起きて、Ubuntuを削除したい場合、「Win+R」で「cmd」を起動し、以下のコマンドを実行する。
 
 ```
-wsl --unregister Ubuntu-18.04
+wsl --unregister Ubuntu-20.04
 ```
 
-バックアップを取る場合は、下記コマンドで `./Ubuntu-18.04.tar` としてバックアップされる。
+バックアップを取る場合は、下記コマンドで `./Ubuntu-20.04.tar` としてバックアップされる。
 
 ```
-wsl --export Ubuntu-18.04 ./Ubuntu-18.04.tar
+wsl --export Ubuntu-20.04 ./Ubuntu-20.04.tar
 ```
 
 
